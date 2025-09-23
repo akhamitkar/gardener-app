@@ -1,0 +1,25 @@
+{
+    "gardeners": [
+        {
+            "id": 1,
+            "name": "Alice Green",
+            "skills": ["Lawn Mowing", "Weeding", "Planting"],
+            "location": "Greenwood",
+            "rating": 4.8
+        },
+        {
+            "id": 2,
+            "name": "Bob Gardener",
+            "skills": ["Pruning", "Hedge Trimming", "Landscaping"],
+            "location": "Oakville",
+            "rating": 4.5
+        },
+        {
+            "id": 3,
+            "name": "Charlie Bloom",
+            "skills": ["Flower Beds", "Pest Control", "Soil Management"],
+            "location": "Roseburg",
+            "rating": 4.9
+        }
+    ]
+}
